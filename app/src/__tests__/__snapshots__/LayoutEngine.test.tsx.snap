@@ -1,0 +1,52 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LayoutEngine matches snapshot 1`] = `
+<div>
+  <div
+    style="display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; padding: 24px; min-height: 100vh; background-color: rgb(10, 10, 10); color: rgb(255, 255, 255); font-family: \\"SF Pro Display\\", -apple-system, BlinkMacSystemFont, \\"Segoe UI\\", Roboto, Helvetica, Arial, sans-serif; background-size: 20px 20px;"
+  >
+    <style>
+
+            .responsive-container {
+                width: 100%;
+                max-width: 800px;
+                padding: 0 24px;
+            }
+            @media (max-width: 768px) {
+                .responsive-container {
+                    padding: 0 16px;
+                }
+            }
+            @media (min-width: 1024px) {
+                .responsive-container {
+                    max-width: 1024px;
+                }
+            }
+            @media (min-width: 2560px) {
+                .responsive-container {
+                    max-width: 1440px;
+                }
+            }
+
+    </style>
+    <div
+      aria-label="Machined Kinetic Agent Main Interface"
+      style="grid-column: 1 / -1; display: flex; flex-direction: column; align-items: center; justify-content: center; background-color: rgb(26, 26, 26); border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); padding-top: 32px; padding-bottom: 32px; opacity: 0; transform: translateY(20px);"
+      tabindex="0"
+    >
+      <h1
+        style="color: rgb(0, 255, 204); margin: 0px 0px 16px 0px;"
+      >
+        Machined Kinetic Agent
+      </h1>
+      <div
+        class="responsive-container"
+      >
+        <div>
+          Snapshot Test
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
